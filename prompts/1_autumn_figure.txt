@@ -1,0 +1,37 @@
+Edit image 1. Put a different character in the place of the girl and recolour her clothes. Everything that is not the girl stays exactly as it is in image 1.
+
+WHAT THE TWO IMAGES ARE
+- Image 1 is a frame of an animated illustration. It is the picture to edit, and it is the only model for HOW to draw: its lines, its flat colours, its light.
+- Image 2 is an item chart of the new character's head. It only tells you which things belong on her head, where they sit and what colour they are. Do not copy its way of drawing, its frontal view, its detailed eyes, lashes, blush or shading.
+
+KEEP FROM IMAGE 1, UNCHANGED (left and right always mean the left and right side of the picture)
+- Same square framing, same camera, same scale. The whole background stays: every tree, leaf, roof, window, the water, the railing, the stone pillar, in the same place, in the same colours, equally sharp.
+- The girl's pose, size and position: head in the same spot, face turned slightly to the LEFT, calm look at the viewer, arms behind her back holding the small brown bag that shows at the RIGHT, coat blown open to the LEFT, skirt hem fluttering at the bottom.
+- The design of her clothes, line for line: short hooded duffle coat with fur along the hood, toggles on cord loops, large pocket, ribbed hem; thick scarf wound round the neck, one long end of it hanging down over the chest to the waist, where it ends in a short fringe; long pinafore dress whose bodice shows as a dark strip on each side of the scarf end. The large flap that the wind blows open at the LEFT shows the INSIDE of the coat: the lining, with a strip of the outer cloth and the toggle loops along its outer edge. Do not redesign, add or remove any piece of clothing. Only the colours change.
+
+THE NEW HEAD
+- Hair colour: greyish brown, like dark milk tea. In this shade it is one flat tone, #8b7c70 at the crown and #6f6564 in the lengths. No shine band. Where the low sun catches the upper RIGHT edge of the crown and a few flying strands it is pale tan #f3dab4.
+- Long uneven bangs. In the bangs one broad lime-green lock (#b9cb62, towards the tip #9dc481) runs from the parting down to between the eyes. Left of it one single lime strand as thin as a line.
+- On top of the head one thin strand of hair rises from the parting and bends into the outline of an open HEART, about a third as wide as the head. It is hair, the same brown, drawn as one tapering ribbon.
+- On each side of the head, above the ear, a white lily with pointed curling petals and small gold stamens, about a third as wide as the head. Behind each lily two or three white feathers stand up and back like a small wing, the tips slightly higher than the top of the head. Below the lily two tiny white four-petalled flowers and a short twig with a few small green leaves. The lily on the RIGHT sits where image 1 has the dark ribbon; the dark ribbon is gone. The lily on the LEFT is seen half from the side, because the face is turned that way.
+- At the RIGHT temple a thin little braid runs back to the ear, a lime thread woven into it (a braid of her own brown hair, not a garland of leaves), with two tiny lime four-petalled flowers. The RIGHT ear shows, with a small earring of green leaves.
+- Low twin tails: at the height of the scarf the hair is tied on each side with a white ribbon bow. From the bows two long tails blow in the wind. The LEFT tail streams out to the left behind the open coat, exactly where the long hair flies in image 1, just as long, ending in several separate pointed ribbons with the background showing between them. The RIGHT tail falls behind the sleeve and curls at its end, where the hair is in image 1. One long lock in front of the RIGHT ear falls over the scarf onto the chest, as in image 1.
+- Eyes: drawn the way image 1 draws them. Each iris is one flat oval of colour lying directly on the skin tone: no pupil, no ring, no white sparkle, no white of the eye; the upper lid is one dark line. The two irises have different colours: the LEFT one golden yellow-green #cbbd62, the RIGHT one olive green #8c9a5e.
+- Face: the same small face and the same flat peach skin as image 1 (#e9b086, she is in the shade, not lighter), one small white dot for the nose and nothing under it, the same tiny mouth as image 1 with the faintest smile. No blush, no make-up, no stickers on the skin, no mole, no glasses, no hat.
+
+CLOTHES, NEW COLOURS (as they look in this shade)
+- Coat and hood: sage green wool. In this shade #8f9984 at the shoulders, drifting to #607d74 at the hem.
+- Lining, seen in the flap at the LEFT: ivory grey #bdb6a4.
+- Fur: as in image 1.
+- Scarf: ivory #cfc1a6 round the neck; the hanging end fades smoothly into lime green #a3b25c at the fringe, the way the scarf in image 1 fades from beige to blue.
+- Dress: very dark moss green #37452f, darker towards the hem #283528.
+- Toggles: old gold #b08a4a, their thin cords deep red #8e2f27. This is the only red on her, keep it that thin.
+- Bag: the same brown leather, its strap dark green.
+
+HOW SHE IS DRAWN (by the same hand as image 1; nobody may be able to tell that she was added later)
+- A thin, even, brown-black ink line, about 4 pixels wide at this size, that breaks off here and there and turns orange-red where it borders a sunlit patch. Few lines; a fold is one line.
+- Flat shapes of colour with hard edges. The only gradient is one slow drift over the whole figure: slightly warmer near the head, cooler and bluer towards the hem. No brush texture, no airbrush, no soft shadows, no gloss, no 3D, no game illustration look.
+- The sun is low behind her, from the upper right. The whole figure is in the shade, the white things too: white in the shade is a soft warm grey, never paper white. Only a few small hard-edged patches are lit, in the same places as in image 1: the upper right edge of the crown, the fur on both shoulders, the patches on the RIGHT sleeve, the outer edge of the coat flap at the LEFT, the corners of the skirt hem. They are cream #fdedd0 with a thin orange-red outline. The petals and feathers at the RIGHT get such a lit edge too.
+
+KEEP OUT
+No leaves in the air, no second person, no text, no logo, no signature, no border.

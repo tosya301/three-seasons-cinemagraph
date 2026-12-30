@@ -1,0 +1,6 @@
+# Python 3.12。后面是做成片时的版本，新一点的也能用
+numpy            # 2.5.3
+opencv-python    # 5.0.0
+scipy            # 1.18.1
+numba            # 0.67.0
+imageio-ffmpeg   # 电脑上没有装 ffmpeg 时用它带的那份
