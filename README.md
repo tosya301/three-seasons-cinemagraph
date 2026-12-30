@@ -10,6 +10,8 @@
 
 原尺寸 2880×2168 的在这里下载：[three-seasons_2880x2168.mp4](https://github.com/tosya301/three-seasons-cinemagraph/releases/download/v1.0/three-seasons_2880x2168.mp4)（约 370 MB）。
 
+三个季节也可以单独下载，每支 14 秒，首尾相接，能当动态壁纸，同样是 2880×2168：秋（[浅绿外套](https://github.com/tosya301/three-seasons-cinemagraph/releases/download/v1.0/autumn_light-coat_2880x2168.mp4)、[深绿外套](https://github.com/tosya301/three-seasons-cinemagraph/releases/download/v1.0/autumn_dark-coat_2880x2168.mp4)），冬（[深绿外套](https://github.com/tosya301/three-seasons-cinemagraph/releases/download/v1.0/winter_dark-coat_2880x2168.mp4)、[浅绿外套](https://github.com/tosya301/three-seasons-cinemagraph/releases/download/v1.0/winter_light-coat_2880x2168.mp4)），[春](https://github.com/tosya301/three-seasons-cinemagraph/releases/download/v1.0/spring_2880x2168.mp4)。
+
 这个仓库是它的制作教程，也带了一套小工具，可以把你自己的一张画做成循环动画。
 
 ## 怎么做的
@@ -133,7 +135,7 @@ python -m film.winter.scene 视频 冬夜.mp4
 - 角色的官方立绘，和从它做出来的头部特征图。
 - 秋天生成的整图，只放了抠好的人物图层；还有给深绿外套当配色参考的那一张，是同一个人的另一套配色，也是生成的。
 - 调用图片模型、放大视频用的通用脚本。
-- 2880 宽的成片。一个文件超过了 GitHub 仓库 100 MB 的上限，放在 [Releases](https://github.com/tosya301/three-seasons-cinemagraph/releases) 里。
+- 2880 宽的视频。58 秒的成片一个文件就超过了 GitHub 仓库 100 MB 的上限，所以和三个季节的循环一起放在 [Releases](https://github.com/tosya301/three-seasons-cinemagraph/releases) 里。
 
 ## 来源和署名
 
