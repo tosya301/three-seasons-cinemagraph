@@ -8,6 +8,8 @@
 
 完整的一份在这里：[final/three-seasons_1440x1084.mp4](final/three-seasons_1440x1084.mp4)（60 帧每秒，无声）。
 
+原尺寸 2880×2168 的在这里下载：[three-seasons_2880x2168.mp4](https://github.com/tosya301/three-seasons-cinemagraph/releases/download/v1.0/three-seasons_2880x2168.mp4)（约 370 MB）。
+
 这个仓库是它的制作教程，也带了一套小工具，可以把你自己的一张画做成循环动画。
 
 ## 怎么做的
@@ -131,7 +133,7 @@ python -m film.winter.scene 视频 冬夜.mp4
 - 角色的官方立绘，和从它做出来的头部特征图。
 - 秋天生成的整图，只放了抠好的人物图层；还有给深绿外套当配色参考的那一张，是同一个人的另一套配色，也是生成的。
 - 调用图片模型、放大视频用的通用脚本。
-- 2880 宽的成片，太大了。
+- 2880 宽的成片。一个文件超过了 GitHub 仓库 100 MB 的上限，放在 [Releases](https://github.com/tosya301/three-seasons-cinemagraph/releases) 里。
 
 ## 来源和署名
 
